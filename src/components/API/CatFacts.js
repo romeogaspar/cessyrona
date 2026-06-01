@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import Card from "react-bootstrap/Card";
-import Row from "react-bootstrap/row";
+import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Pagination from "react-bootstrap/Pagination";
 
